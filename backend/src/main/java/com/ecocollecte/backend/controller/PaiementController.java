@@ -10,7 +10,6 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/paiements")
-@CrossOrigin(origins = "http://localhost:5173")
 public class PaiementController {
 
     private final PaiementService service;

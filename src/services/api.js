@@ -1,4 +1,4 @@
-const API_URL = "http://192.168.88.79:8081/api";
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:8081/api";
 
 async function envoyer(url, donnees) {
     const response = await fetch(`${API_URL}${url}`, {
